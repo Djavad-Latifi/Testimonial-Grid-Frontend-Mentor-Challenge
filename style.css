@@ -1,0 +1,131 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #ecf2f8;
+    font-family: "Barlow Semi Condensed", sans-serif;
+}
+
+
+/* .barlow-semi-condensed-medium {
+  
+  font-weight: 500;
+  font-style: normal;
+}
+
+.barlow-semi-condensed-semibold {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+} */
+
+
+
+#testimonials-grid-container{
+    padding: 8% 4%;
+}
+
+#testimonials-1{
+    background-color: #7541c8;
+    color: white;
+}
+
+#testimonials-2{
+    background-color: #48556a;
+    color: white;
+}
+
+#testimonials-3,
+#testimonials-5{
+    background-color: #ffffff;
+    color: #48556a;
+}
+
+#testimonials-4{
+    background-color: #19212e;
+    color: white;
+}
+
+.grid-item{
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 4px 3px 6px 0px rgba(0,0,0,0.5);
+    font-size: 13px;
+}
+
+.header{
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.header img{
+    border-radius: 50%;
+    margin-right: 20px;
+    border: 2px solid #c4a2f6;
+}
+
+.header-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.grid-item h4{
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.grid-item p{
+    opacity: 70%;
+}
+.grid-item .name{
+    opacity: 100%;
+    font-size: 1rem;
+}
+
+.grid-item .role{
+    opacity: 0.5;
+}
+
+@media (min-width:576px){
+    #testimonials-grid-container{
+        display: flex;
+        max-width: 1440px;
+        margin: 0 auto;
+    }
+    
+    #testimonials-5{
+        flex-basis: 25%;
+    }
+
+    #left-side{
+        display: flex;
+        flex-direction: column;
+        flex-basis: 75%;
+    }
+
+    #left-side-top,
+    #left-side-bottom{
+        display: flex;
+        flex-basis: 50%;
+    }
+
+    #testimonials-1,
+    #testimonials-4{
+        flex-basis: 70%;
+    }
+
+    #testimonials-2,
+    #testimonials-3{
+        flex-basis: 30%;
+    }
+
+    #left-side .grid-item{
+        margin-right: 20px;
+    }
+}
